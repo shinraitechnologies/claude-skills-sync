@@ -1,6 +1,6 @@
 ---
 name: "pr-review-expert"
-description: "Use when the user asks to review pull requests, analyze code changes, check for security issues in PRs, or assess code quality of diffs."
+description: "Review a pull request or diff for bugs, security and quality, file by file. Use whenever the user asks to review a PR or look over their changes."
 ---
 
 # PR Review Expert
